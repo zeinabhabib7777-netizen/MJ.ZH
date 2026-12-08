@@ -1,0 +1,6 @@
+{
+  "name": "مِداد — منصة الكورسات والفيديوهات التعليمية",
+  "description": "منصة متكاملة لرفع وعرض الكورسات التعليمية والفيديوهات مع متابعة التقدّم والملاحظات الزمنية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
